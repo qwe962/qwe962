@@ -1,16 +1,46 @@
-## Hi there 👋
+# qwe962
 
-<!--
-**qwe962/qwe962** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI Inference Optimization Engineer**
 
-Here are some ideas to get you started:
+I focus on deploying and optimizing large language and diffusion models, from GPU runtime configuration and multi-GPU execution to reliable, production-oriented inference APIs.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About
+
+My work spans model runtimes, GPU infrastructure, containerized serving, and API engineering. I have hands-on experience deploying MiniMax, DeepSeek, and Qwen models, including real-world validation on NVIDIA H20 multi-GPU systems.
+
+I care about the full inference path: model and framework compatibility, parallel execution, memory constraints, service startup, authentication, health checks, and end-to-end request validation.
+
+## Technical Focus
+
+- **Inference engines:** SGLang and vLLM
+- **GPU computing:** PyTorch, CUDA, NVIDIA H20, and multi-GPU execution
+- **Deployment:** Docker, model artifacts, runtime configuration, and service validation
+- **Model systems:** MiniMax-H3, DeepSeek, Qwen, and diffusion-based generation
+- **API engineering:** FastAPI, API compatibility, authentication, and administrative controls
+- **Reliability:** Health checks, failure diagnosis, resource constraints, and end-to-end testing
+
+## Featured Open Source Work
+
+- [SGLang PR #37821](https://github.com/sgl-project/sglang/pull/37821) — **Open contribution, submitted for review.** Adds standard and admin API key authentication to the Diffusion HTTP Server, with CPU unit tests and deployment validation using MiniMax-H3 FL2VA on four NVIDIA H20 GPUs.
+
+## Selected Projects
+
+### Multi-GPU Inference Deployment
+
+Deployment and validation work for large generative models on NVIDIA H20 systems, covering GPU topology, runtime compatibility, containerized environments, model loading, and service exposure.
+
+### Inference Configuration and Optimization
+
+Evaluation of parallel execution strategies, memory constraints, framework support, and model-specific runtime settings for SGLang and vLLM deployments.
+
+### Diffusion Image and Video Serving
+
+Deployment of diffusion generation services, including MiniMax-H3 FL2VA video generation, authenticated HTTP APIs, operational endpoints, and end-to-end output validation.
+
+### Reliable Inference APIs
+
+API integration work focused on predictable behavior, access control, health and readiness checks, administrative operations, and service stability.
+
+## Contact
+
+- GitHub: [@qwe962](https://github.com/qwe962)
