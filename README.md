@@ -6,14 +6,14 @@ I focus on deploying and optimizing large language and diffusion models, from GP
 
 ## About
 
-My work spans model runtimes, GPU infrastructure, containerized serving, and API engineering. I have hands-on experience deploying MiniMax, DeepSeek, and Qwen models, including real-world validation on NVIDIA H20 multi-GPU systems.
+My work spans model runtimes, GPU infrastructure, containerized serving, and API engineering. I have extensive hands-on experience repeatedly deploying and troubleshooting MiniMax, DeepSeek, and Qwen models on 8-GPU NVIDIA H20 systems.
 
 I care about the full inference path: model and framework compatibility, parallel execution, memory constraints, service startup, authentication, health checks, and end-to-end request validation.
 
 ## Technical Focus
 
 - **Inference engines:** SGLang and vLLM
-- **GPU computing:** PyTorch, CUDA, NVIDIA H20, and multi-GPU execution
+- **GPU computing:** PyTorch, CUDA, 8-GPU NVIDIA H20 systems, and multi-GPU execution
 - **Deployment:** Docker, model artifacts, runtime configuration, and service validation
 - **Model systems:** MiniMax-H3, DeepSeek, Qwen, and diffusion-based generation
 - **API engineering:** FastAPI, API compatibility, authentication, and administrative controls
@@ -27,7 +27,7 @@ I care about the full inference path: model and framework compatibility, paralle
 
 ### Multi-GPU Inference Deployment
 
-Deployment and validation work for large generative models on NVIDIA H20 systems, covering GPU topology, runtime compatibility, containerized environments, model loading, and service exposure.
+Repeated deployment and validation work for large generative models on 8-GPU NVIDIA H20 systems, covering GPU topology, runtime compatibility, containerized environments, model loading, and service exposure.
 
 ### Inference Configuration and Optimization
 
