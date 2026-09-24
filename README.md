@@ -1,4 +1,4 @@
-# qwe962
+# liumingkang@kingsoft.com
 
 **AI Inference Deployment & Optimization Engineer**
 
