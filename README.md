@@ -2,7 +2,7 @@
 
 **AI Inference Deployment & Optimization Engineer**
 
-[Portfolio](https://qwe962.github.io/) · [AI Inference Playbook](https://github.com/qwe962/ai-inference-playbook) · [SGLang PR #37821](https://github.com/sgl-project/sglang/pull/37821)
+[Portfolio](https://qwe962.github.io/) · [AI Inference Playbook](https://github.com/qwe962/ai-inference-playbook)
 
 I deploy, adapt, and optimize large language and diffusion models across heterogeneous accelerator platforms, from runtime compatibility and parallel execution to reliable, production-oriented inference APIs.
 
