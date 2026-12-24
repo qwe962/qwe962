@@ -1,20 +1,24 @@
 # qwe962
 
-**Inference Systems Engineer**
+**Inference Systems Engineer** · [Portfolio](https://qwe962.github.io/) · [Email](mailto:liumingkang@kingsoft.com)
 
-I deploy LLM and diffusion services with SGLang and vLLM. I work across NVIDIA H20 and Ascend 910C environments and contribute upstream to model serving, Kubernetes inference orchestration, and container runtimes.
-
-## Selected Open Source Contributions
-
-- **RoleBasedGroup (merged)**. Fixed scaling and admission failures for workloads with metadata-only Pod templates. Also fixed the service discovery example for both ConfigMap formats. [#668](https://github.com/sgl-project/rbg/pull/668) · [#678](https://github.com/sgl-project/rbg/pull/678)
-- **nerdctl (merged)**. Restored default `rprivate` propagation for shorthand bind mounts and verified the behavior on openEuler and Ubuntu. [#5366](https://github.com/containerd/nerdctl/pull/5366)
-- **SGLang (open)**. Proposed API key authentication for Diffusion HTTP and WebSocket endpoints, with regression tests for both transports. [#37821](https://github.com/sgl-project/sglang/pull/37821)
-- **containerd (open)**. Proposed replaying ext4 journals on private copies so blockfile snapshots can be mounted read-only when their backing images need recovery. [#14658](https://github.com/containerd/containerd/pull/14658)
+I deploy language and diffusion models with SGLang and vLLM on NVIDIA H20 and Ascend 910C systems. I also work on the software around them, from CPU kernels to Kubernetes workloads and container mounts.
 
 ## Projects
 
-- **Model Serving Smoke Tests** checks health, model discovery, authentication, and inference on running model services. [Repository](https://github.com/qwe962/model-serving-smoke-tests)
-- **AI Inference Playbook** collects deployment recipes, performance notes, and troubleshooting guides. [Repository](https://github.com/qwe962/ai-inference-playbook)
-- **Portfolio** covers accelerator deployment, model adaptation, and serving case studies. [Website](https://qwe962.github.io/)
+- [**Model Serving Smoke Tests**](https://github.com/qwe962/model-serving-smoke-tests) · Check a running endpoint from a CPU client. Verify the expected model ID, test API-key behavior and save a JSON report before sending inference traffic.
+- [**AI Inference Playbook**](https://github.com/qwe962/ai-inference-playbook) · Deployment notes and practical guides in Chinese. Start with [checking a model rollout](https://github.com/qwe962/ai-inference-playbook/blob/main/docs/api-and-operations/model-rollout-checks.md).
 
-[Email](mailto:liumingkang@kingsoft.com)
+## Merged contributions
+
+| Project | Change |
+| --- | --- |
+| [SGLang #60409](https://github.com/sgl-project/sglang/pull/60409) | Added validation for stride, padding, input channels and kernel width in CPU Conv1d. The checks prevent division by zero during shape calculations. |
+| [RoleBasedGroup #668](https://github.com/sgl-project/rbg/pull/668) · [#678](https://github.com/sgl-project/rbg/pull/678) | Fixed updates to workloads with metadata-only Pod templates and corrected service discovery examples for both ConfigMap formats. |
+| [nerdctl #5366](https://github.com/containerd/nerdctl/pull/5366) | Restored default `rprivate` propagation for shorthand bind mounts. |
+
+## Selected proposals
+
+- **vLLM** · [Trace grammar queue and compilation times](https://github.com/vllm-project/vllm/pull/77122) and [bind cache event publishers to a specific interface](https://github.com/vllm-project/vllm/pull/76640).
+- **SGLang** · [Preserve CORS headers on Diffusion authentication errors and support API keys in benchmarks](https://github.com/sgl-project/sglang/pull/37821).
+- **containerd** · [Recover ext4 journals on private copies for read-only blockfile views](https://github.com/containerd/containerd/pull/14658).
